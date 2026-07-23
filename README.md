@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Nischala G S — Systems Engineer & AI/ML Researcher" />
+<img src="assets/banner.svg?v=1" width="100%" alt="Nischala G S — Systems Engineer &amp; AI/ML Researcher" />
 
 <br/>
 
@@ -33,7 +33,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## About
 
@@ -53,7 +53,7 @@ I build backend and distributed systems, then make them provable — security sc
 
 **Currently exploring:** agentic AI safety boundaries, physics-informed ML, quantum-classical hybrid computing.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Current Work
 
@@ -81,7 +81,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -149,7 +149,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 </td></tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -211,7 +211,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 <sub>Repo links above are placeholders — swap in your actual repository URLs (see <code>SETUP.md</code>).</sub>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Research
 
@@ -225,7 +225,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 **Research interests:** physics-informed ML, agentic AI safety, quantum-classical hybrid computing, graph-based systems
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Achievements
 
@@ -236,7 +236,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 - 🧭 Chair, IEEE CIS (BNMIT) — 20+ workshops delivered, 40% membership growth
 - 🧭 Secretary, TechIT Coding Club — 15+ hackathons/year, 500+ students reached
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## GitHub Analytics
 
@@ -247,7 +247,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nischala755&hide_border=true&background=0A0E14&stroke=0A0E14&ring=4FD1C5&fire=7C6FF0&currStreakLabel=E6E8EB" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nischala755&hide_border=true&background=0A0E14&stroke=0A0E14&ring=4FD1C5&fire=7C6FF0&currStreakLabel=E6E8EB&currStreakNum=E6E8EB&sideNums=8B94A3&sideLabels=8B94A3&dates=5B6472" />
 
 <br/>
 
@@ -260,7 +260,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Current Focus
 
@@ -272,7 +272,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 - [ ] Physics-informed ML
 - [ ] Quantum-classical hybrid computing
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Timeline
 
@@ -284,7 +284,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 | **2025 – 2026** | 4 peer-reviewed publications (IEEE ×3, Springer Nature ×1); 2 patents filed |
 | **Ongoing** | IEEE CIS Chair, BNMIT; Secretary, TechIT Coding Club |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 ## Connect
 
@@ -301,7 +301,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=1" width="100%" alt="" />
 
 <div align="center">
 <sub>Build before talking. Optimize after measuring.</sub>
