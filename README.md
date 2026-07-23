@@ -242,9 +242,6 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-phi-blush-20.vercel.app/api?username=nischala755&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&icon_color=7C6FF0&text_color=8B94A3" />
-<img height="165" src="https://github-readme-stats-phi-blush-20.vercel.app/api/top-langs/?username=nischala755&layout=compact&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&text_color=8B94A3" />
-
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nischala755&hide_border=true&background=0A0E14&stroke=0A0E14&ring=4FD1C5&fire=7C6FF0&currStreakLabel=E6E8EB&currStreakNum=E6E8EB&sideNums=8B94A3&sideLabels=8B94A3&dates=5B6472" />
