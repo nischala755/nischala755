@@ -209,7 +209,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 </details>
 
-<sub>Repo links above are placeholders — swap in your actual repository URLs (see <code>SETUP.md</code>).</sub>
+
 
 <img src="assets/divider.svg?v=1" width="100%" alt="" />
 
@@ -242,8 +242,8 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nischala755&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&icon_color=7C6FF0&text_color=8B94A3" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nischala755&layout=compact&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&text_color=8B94A3" />
+<img height="165" src="https://github-readme-stats-phi-blush-20.vercel.app/api?username=nischala755&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&icon_color=7C6FF0&text_color=8B94A3" />
+<img height="165" src="https://github-readme-stats-phi-blush-20.vercel.app/api/top-langs/?username=nischala755&layout=compact&hide_border=true&bg_color=0A0E14&title_color=4FD1C5&text_color=8B94A3" />
 
 <br/>
 
