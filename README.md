@@ -209,7 +209,7 @@ Merged a tool-authorization feature into LangChain, adding access-control checks
 
 </details>
 
-<sub>Repo links above are placeholders — swap in your actual repository URLs (see <code>SETUP.md</code>).</sub>
+
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
