@@ -1,33 +1,47 @@
+<div align="center">
+
 # Nischala G S
 
-I build reliable backend systems at the intersection of distributed computing, security, and applied AI. I’m studying Artificial Intelligence and Machine Learning at BNM Institute of Technology, Bengaluru.
+### Building systems that are reliable, secure, and explainable.
 
-[Portfolio](https://nischalags.in) · [LinkedIn](https://linkedin.com/in/nischalags) · [Email](mailto:nischala755@gmail.com)
+I work across distributed systems, security automation, and applied AI—turning complex ideas into software people can inspect and trust.
 
-## Selected work
+[Portfolio](https://nischalags.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/nischalags) &nbsp;·&nbsp; [Email](mailto:nischala755@gmail.com)
 
-**NEXUS — Distributed ML inference**  
-An inference platform with consistent-hash routing, rate limiting, dynamic batching, worker health checks, and Prometheus metrics. Built with Spring Boot, Python, ONNX Runtime, Redis, and Kubernetes.
+<br>
 
-**SENTINEL — Security automation**  
-A policy-based pipeline that brings static analysis, container, dependency, and secrets scanning into one review workflow, with checks triggered on pushes and pull requests.
+**4** peer-reviewed publications &nbsp; / &nbsp; **2** patents filed &nbsp; / &nbsp; **3×** national hackathon winner
 
-**UBID Mesh — Business identity resolution**  
-An entity-resolution system that matches fragmented records using multiple signals, assigns confidence scores, and supports reviewer decisions through an identity graph.
-
-**ComplyLens — Explainable compliance**  
-A Salesforce-native compliance copilot built around configurable rules and deterministic evaluation. Its AI layer explains decisions without making them.
-
-## Research & open source
-
-My research spans optimization, edge AI, decentralized systems, and graph theory. I’ve authored four peer-reviewed publications and filed two patents with the Indian Patent Office.
-
-I’ve also contributed tool-authorization checks to LangChain.
-
-## Focus
-
-Distributed systems · Security automation · Applied AI · Explainable systems
+</div>
 
 ---
 
-[GitHub](https://github.com/nischala755) · [LinkedIn](https://linkedin.com/in/nischalags) · [Portfolio](https://nischalags.in)
+## The work
+
+| Project | What it does |
+| :--- | :--- |
+| **NEXUS**<br>Distributed ML inference | Routes requests across inference workers with rate limiting, dynamic batching, health checks, and observability. **Spring Boot · Python · ONNX Runtime · Redis · Kubernetes** |
+| **SENTINEL**<br>Security automation | Brings static analysis, container, dependency, and secrets scanning into one policy-based review pipeline. **Spring Boot · FastAPI · Semgrep · Trivy** |
+| **UBID Mesh**<br>Entity resolution | Connects fragmented business records using multiple matching signals, confidence scores, reviewer workflows, and an identity graph. **FastAPI · React · Neo4j · D3.js** |
+| **ComplyLens**<br>Explainable compliance | Evaluates configurable compliance rules deterministically, then uses an AI layer to explain the result. **Salesforce · Apex · Agentforce** |
+
+## How I think about engineering
+
+> A good system should make its decisions understandable—and its failures observable.
+
+That principle runs through my work: confidence scores for uncertain matches, policy gates for security findings, health signals for distributed workers, and clear boundaries between AI explanations and rule-based decisions.
+
+## Research & open source
+
+I’m an AI and ML undergraduate at **BNM Institute of Technology, Bengaluru**. My published research covers decentralized finance, edge AI, optimization, and spectral graph theory. I’ve also contributed tool-authorization checks to **LangChain**.
+
+**Current interests:** agentic AI safety, ML infrastructure, and graph-based systems.
+
+---
+
+<div align="center">
+
+**Explore the work**  
+[GitHub](https://github.com/nischala755) &nbsp;·&nbsp; [Portfolio](https://nischalags.in) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/nischalags)
+
+</div>
